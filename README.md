@@ -10,7 +10,7 @@
 
 💻 **Aspiring Software Front-End Developer**  
 🌐 **Web Development | Python | SQL | HTML | CSS | JavaScript**  
-🚀 **CODSOFT Web Development Intern**  
+🚀 **Web Development Intern - ApexPlanet Software Pvt. Ltd.(1 Jun 2026-16 Jul 2026)**  
 📍 **India**
 
 </div>
