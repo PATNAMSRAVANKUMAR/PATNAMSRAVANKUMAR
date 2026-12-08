@@ -3,14 +3,14 @@
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=26&amp;pause=1200&amp;color=BB86FC&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Computer+Science+Engineering+Student;Aspiring+Software+Front-End+Developer;Web+Developer+%7C+Python+%7C+SQL;HTML+%7C+CSS+%7C+JavaScript;Web+Development+Intern+ApexPlanet+Software+Pvt.+Ltd.+(1+Jun+2026-16+Jul+2026);Open+to+Internships+and+Full-Time+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=BB86FC&center=true&vCenter=true&width=1100&lines=Computer+Science+Engineering+Student;Aspiring+Front-End+Developer;Web+Developement+%7C+Python;HTML+%7C+CSS+%7C+JavaScript;Web+Development+Intern+%40+ApexPlanet;Internship;Open+to+Internships+and+Full-Time+Opportunities" alt="Typing SVG" />
 </h1>
 
 <div align="center">
 
-💻 **Aspiring Software Front-End Developer**  
-🌐 **Web Development | Python | SQL | HTML | CSS | JavaScript**  
-🚀 **Web Development Intern - ApexPlanet Software Pvt. Ltd. (1 Jun 2026 - 16 Jul 2026)**  
+💻 **Aspiring Front-End Developer**  
+🌐 **Web Development | Python | HTML | CSS | JavaScript**  
+🚀 **Web Development Intern - ApexPlanet Software Pvt. Ltd.**  
 📍 **India**
 
 </div>
