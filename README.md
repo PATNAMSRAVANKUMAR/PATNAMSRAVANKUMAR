@@ -1,19 +1,21 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C2FA0&height=180&section=header&text=PATNAM%20SRAVAN%20KUMAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=6C2FA0&amp;height=180&amp;section=header&amp;text=PATNAM%20SRAVAN%20KUMAR&amp;fontSize=50&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35" />
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1200&color=BB86FC&center=true&vCenter=true&width=900&lines=Computer+Science+Engineering+Student;Aspiring+Software+Front-End+Developer;Web+Developer+%7C+Python+%7C+SQL;HTML+%7C+CSS+%7C+JavaScript;Web+Development+Intern+ApexPlanet+Software+Pvt.+Ltd.+(1 Jun 2026-16 Jul 2026);Open+to+Internships+and+Full-Time+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=26&amp;pause=1200&amp;color=BB86FC&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Computer+Science+Engineering+Student;Aspiring+Software+Front-End+Developer;Web+Developer+%7C+Python+%7C+SQL;HTML+%7C+CSS+%7C+JavaScript;Web+Development+Intern+ApexPlanet+Software+Pvt.+Ltd.+(1+Jun+2026-16+Jul+2026);Open+to+Internships+and+Full-Time+Opportunities" alt="Typing SVG" />
 </h1>
 
 <div align="center">
 
 💻 **Aspiring Software Front-End Developer**  
 🌐 **Web Development | Python | SQL | HTML | CSS | JavaScript**  
-🚀 **Web Development Intern - ApexPlanet Software Pvt. Ltd.(1 Jun 2026-16 Jul 2026)**  
+🚀 **Web Development Intern - ApexPlanet Software Pvt. Ltd. (1 Jun 2026 - 16 Jul 2026)**  
 📍 **India**
 
 </div>
+```
+
 
 ---
 
