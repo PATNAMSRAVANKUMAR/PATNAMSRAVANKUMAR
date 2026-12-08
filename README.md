@@ -3,10 +3,17 @@
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1200&amp;color=BB86FC&amp;center=true&amp;vCenter=true&amp;width=1100&amp;lines=Computer+Science+Engineering+Student;Aspiring+Front-End+Web+Developer;Web+Development+%7C+Python+%7C+SQL;HTML+%7C+CSS+%7C+JavaScript;Web+Development+Intern+%40+ApexPlanet;1+Jun+2026+-+16+Jul+2026;Open+to+Internships+and+Full-Time+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1200&amp;color=BB86FC&amp;center=true&amp;vCenter=true&amp;width=1100&amp;lines=Computer+Science+Engineering+Student;Aspiring+Front-End+Web+Developer;Web+Development+%7C+Python;HTML+%7C+CSS+%7C+JavaScript;Web+Development+Intern+%40+ApexPlanet;Open+to+Internships+and+Full-Time+Opportunities" alt="Typing SVG" />
 </h1>
 
 <div align="center">
+
+💻 **Aspiring Front-End Web Developer**  
+🌐 **Web Development | Python | HTML | CSS | JavaScript**  
+🚀 **Web Development Intern – ApexPlanet Software Pvt. Ltd.**  
+📍 **India**
+
+</div>
 
 💻 **Aspiring Front-End Web Developer**  
 🌐 **Web Development | Python | SQL | HTML | CSS | JavaScript**  
