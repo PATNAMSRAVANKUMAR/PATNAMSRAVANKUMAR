@@ -21,7 +21,6 @@
 📍 **India**
 
 </div>
-```
 
 💻 **Aspiring Front-End Developer**  
 🌐 **Web Development | Python | HTML | CSS | JavaScript**  
@@ -29,7 +28,6 @@
 📍 **India**
 
 </div>
-```
 
 
 ---
